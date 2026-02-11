@@ -30,9 +30,6 @@ Python · SQL · TensorFlow · Scikit-learn Pandas · NumPy · Matplotlib · Sea
 
 🏥 Automated Medical Image Analysis Developed a deep learning pipeline for disease detection and medical imaging analysis using advanced CNN-based architectures
 
-📢 Currently
-
-✅ PhD Research in Multimodal AI & Global Health ✅ Building data-driven AI products @ Le Wagon Bootcamp ✅ Sharing AI & ML insights on Medium → @AI_with_Zakariae
 
 📫 Connect With Me
 
