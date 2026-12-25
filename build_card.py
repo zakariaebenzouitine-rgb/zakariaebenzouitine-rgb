@@ -37,7 +37,8 @@ ROWS = [
     field("IDE", "T3 Code"),
     field("Agent", "Claude Code"),
     field("Uptime", "powered by atay"),
-    field("Repos", "155, you can see one"),
+    field("Repos", "155 total, 154 private"),
+    [("text", "visibility = "), ("value", '"public"'), ("key", " if "), ("text", "for_fun"), ("key", " else "), ("value", '"private"')],
     [],
     heading("AI Engineering"),
     field("AI.Agents", "Multi-Agent Systems, LangGraph"),
@@ -61,7 +62,7 @@ ROWS = [
 ]
 
 HERE = Path(__file__).parent
-WIDTH, HEIGHT = 960, 536
+WIDTH, HEIGHT = 960, 555
 FRAME = 1.4  # seconds per step of an animated row
 THEMES = {
     "dark": dict(bg="#161b22", text="#f0f6fc", key="#ffa657", value="#a5d6ff", dots="#616e7f", comment="#7ee787"),
