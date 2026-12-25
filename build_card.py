@@ -37,7 +37,7 @@ ROWS = [
     field("IDE", "T3 Code"),
     field("Agent", "Claude Code"),
     field("Uptime", "powered by atay"),
-    field("Repos", "157 total, 154 private"),
+    field("Repos", "156 total, 154 private"),
     [("text", "visibility = "), ("value", '"public"'), ("key", " if "), ("text", "for_fun"), ("key", " else "), ("value", '"private"')],
     [],
     heading("AI Engineering"),
