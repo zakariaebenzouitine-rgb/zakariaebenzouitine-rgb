@@ -40,6 +40,7 @@ ROWS = [
     field("Cloud", "GCP, Docker, Terraform, CI/CD"),
     [],
     heading("Contact"),
+    field("Portfolio", "benzouitine.vercel.app"),
     field("LinkedIn", "in/zakariaebenzouitine"),
     field("Medium", "@AI_with_Zakariae"),
     [],
@@ -64,7 +65,7 @@ def text_row(y, spans):
 def render(theme):
     colors = THEMES[theme]
     css = "".join(f".{name}{{fill:{colors[name]}}}" for name in ("text", "key", "value", "dots", "comment"))
-    rows = "\n".join(text_row(round(36 + i * 19.2, 1), spans) for i, spans in enumerate(ROWS) if spans)
+    rows = "\n".join(text_row(round(35 + i * 18.5, 1), spans) for i, spans in enumerate(ROWS) if spans)
     portrait = (HERE / f"portrait_{theme}.svgfrag").read_text()
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {HEIGHT}" width="{WIDTH}" height="{HEIGHT}" '

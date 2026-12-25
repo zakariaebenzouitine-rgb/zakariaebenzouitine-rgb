@@ -6,6 +6,7 @@
 </a>
 
 <p align="center">
+  <a href="https://benzouitine.vercel.app">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/zakariaebenzouitine/">LinkedIn</a> ·
   <a href="https://medium.com/@AI_with_Zakariae">Medium</a>
 </p>
